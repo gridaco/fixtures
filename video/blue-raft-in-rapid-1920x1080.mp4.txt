@@ -1,0 +1,13 @@
+Blue Raft in Rapid
+
+A camera pan follows a blue raft into Grand Canyon whitewater.
+
+Source page — https://www.nps.gov/media/video/view.htm?id=58F06021-155D-451F-67FE51C28B5004AA
+Download — https://www.nps.gov/nps-audiovideo/audiovideo/84bfd917-8161-4f5b-adb9-5a4ad29271571080p.mp4
+Credit — National Park Service. Blum, Wang and Well.
+Rights — U.S. public domain under the Grand Canyon B-roll archive policy. https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd05.htm
+Changes — local filename only. Original download bytes.
+
+Video — 1920x1080, h264, 24000/1001 fps, 21.98 seconds.
+Audio streams — AAC, silent.
+SHA-256 — da1d63765d4abec0f53363db4b467172139283dfd79e2da79cc05772601e41f6

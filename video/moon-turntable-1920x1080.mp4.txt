@@ -1,0 +1,14 @@
+Moon Essentials: Turntable
+
+A rotating Moon against black for space backgrounds and transitions.
+
+Source page — https://svs.gsfc.nasa.gov/5319
+Download — https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005319/moon_turntable_1080p30.mp4
+Credit — NASA's Scientific Visualization Studio. Visualization by Ernie Wright. Technical support by Laurence Schuler and Ian Jones.
+Rights — U.S. public domain under the SVS reuse policy. https://svs.gsfc.nasa.gov/help/
+NASA media guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Changes — local filename only. Original download bytes.
+
+Video — 1920x1080, h264, 30/1 fps, 120.00 seconds.
+Audio streams — none.
+SHA-256 — b8f35a38adb52cb6a5a20b0d30f7812cd80cff4b14cd94c4d51ac10c69d3368c

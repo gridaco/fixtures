@@ -1,0 +1,14 @@
+Rolling Mist Clouds
+
+Moving mist for atmospheric backgrounds, overlays, and cutaways.
+
+Source page — https://freenaturestock.com/video/rolling-mist-clouds/
+Download — https://cdn.freenaturestock.com/videos/freenaturestock-rolling-mist-clouds.mp4
+Credit — Free Nature Stock
+Rights — CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/
+Source policy — https://freenaturestock.com/license/
+Changes — local filename only. Original download bytes.
+
+Video — 4096x2304, h264, 24000/1001 fps, 13.93 seconds.
+Audio streams — none.
+SHA-256 — ccf95aa7bd5c3891abb2852543a89426e70a4863334c5511cd16d637632d6b78
