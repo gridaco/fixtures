@@ -22,5 +22,43 @@ version and link, and a description of any changes. Public-domain status and
 CC0 address copyright. Check the clip for separately credited material and
 any applicable privacy, publicity, trademark, or endorsement restrictions.
 
+### NASA media sources
+
+NASA is an institutional source for archival footage and high-resolution
+scientific visualizations. NASA-produced media is generally outside U.S.
+copyright protection. The individual asset's credits and terms determine
+whether it is suitable for a shared fixture.
+
+| Source | Content | Rights and reuse |
+| --- | --- | --- |
+| [NASA Image and Video Library](https://images.nasa.gov/) | Spaceflight, astronauts, rockets, engineering, and historical footage | Check the asset's credits and rights against NASA's media guidelines. |
+| [NASA Scientific Visualization Studio](https://svs.gsfc.nasa.gov/) | Scientific animations, simulations, and planetary and climate visualizations | Public domain unless marked otherwise. Some visualizations carry separately licensed music. |
+| [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/) | Earth imagery, satellite observations, and environmental phenomena | NASA Earth Science generally permits reuse. Check each item's credit for copyright exceptions. [Earth Science reuse policy](https://science.nasa.gov/earth/faq/) |
+| [NASA's Eyes](https://science.nasa.gov/eyes/) | Interactive solar-system, planetary, and spacecraft visualizations | Identify the original media and verify rights for that specific item. |
+
+| Use | Guidance |
+| --- | --- |
+| Commercial use | Permitted for eligible assets. Review NASA's commercial-use guidelines, especially for promotional use involving NASA marks or identifiable people. |
+| Modification, raw redistribution, and public GitHub hosting | Permitted for eligible assets after reviewing the intended use and applicable rights. |
+| Asset selection | Select and verify clips individually. Avoid automated bulk imports. |
+| Attribution | Credit NASA and retain the credited creators and contributors. |
+| Endorsement | Avoid implying NASA endorses the project, product, or its use of the media. |
+
+Before importing a clip:
+
+- Confirm who made the footage. For third-party material, verify
+  redistribution rights with the rights holder.
+- Check the audio track separately. For SVS videos with separately licensed
+  music, use a silent version or remove that track unless rights cover reuse.
+- Review identifiable people, third-party trademarks, and NASA insignia.
+- Keep the original asset URL, credits, rights statement, and any edits
+  in the asset's `.txt` sidecar.
+- Check rights in the intended jurisdictions when redistributing outside
+  the United States.
+
+[NASA Media Usage Guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) · [NASA SVS Usage Guidelines](https://svs.gsfc.nasa.gov/help/)
+
+## Fonts
+
 See the [font corpus inventory](fonts/README.md) for font sources and their
 family-specific licenses.
