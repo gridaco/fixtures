@@ -5,17 +5,16 @@ description: Maintain the shared corpus in gridaco/fixtures. Use when adding or 
 
 # Shared fixtures
 
-The shared corpus starts with `fonts/`. The planned additions are `images/`
-and `text-editor/`. Group assets by the format or domain
-consumers test. Keep a behavioral suite such as `text-editor/` intact with its
-case schema and expected results. Within a corpus, use descriptive names and
-keep each case self-contained. Prefer an existing specimen if it exercises the
-same behavior.
+The shared corpus starts with `fonts/`. The next candidate is `images/`.
+Group assets by the format or domain consumers test. Within a corpus,
+use descriptive names and keep each case self-contained. Reuse an existing
+specimen when it exercises the same behavior.
 
 ## Decide what belongs here
 
 - Share inputs with a concrete use across projects. Keep the test runner and
-  implementation-specific expectations with the repo that owns them.
+  implementation-specific expectations with the repo that owns them. The
+  editor-specific `text-editor/` command cases stay with their current consumers.
 - Canonical `.grida` format cases stay with the schema and codecs in
   `gridaco/nothing`. Its renderer suites and replay traces also stay there.
   Agent prompts belong with the product workflows that use them.
