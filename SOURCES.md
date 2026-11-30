@@ -58,6 +58,58 @@ Before importing a clip:
 
 [NASA Media Usage Guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) · [NASA SVS Usage Guidelines](https://svs.gsfc.nasa.gov/help/)
 
+## Music and production audio
+
+Choose tracks whose terms allow commercial use, raw audio redistribution
+(including public GitHub hosting), modification, and repackaging. Prefer
+human-composed music and catalogs with consistent licensing.
+
+### Primary sources
+
+| Source | License | Attribution | AI provenance | Content |
+| --- | --- | --- | --- | --- |
+| [Incompetech](https://incompetech.com/music/royalty-free/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for eligible tracks. [Publisher licensing](https://incompetech.com/music/royalty-free/licenses/) | Required. Use the track's supplied credit. | Kevin MacLeod's catalog. Check the individual track. | Documentary, cinematic, suspense, comedy, and underscore |
+| [HoliznaCC0](https://holiznacc0.bandcamp.com/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) as stated by the artist. Check the release. | Optional | Artist-run archive. AI provenance of newer releases has not been verified. | Lo-fi, jazz, synthwave, ambient, and electronic |
+| [Nullrights](https://nullrights.com/) | CC0 catalog. Follow each track to its original rights statement. | Optional under CC0 | Mixed. The site labels some tracks as AI-generated. | Ambient, cinematic, jazz, electronic, and instrumental |
+| [Sonvela free library](https://sonvela.site/library) | CC0 collection. Follow full-length tracks to their original source and confirm the license. | Optional under CC0 | The publisher describes the [library tracks as human-made](https://sonvela.site/guides/ai-music-training-data-explained). Its [generator has separate terms](https://sonvela.site/licensing/). | Ambient, lo-fi, electronic, and classical instrumentals |
+
+### Secondary sources requiring manual review
+
+| Source | License | Content | What to review |
+| --- | --- | --- | --- |
+| [Scott Buckley](https://www.scottbuckley.com.au/library/) | CC BY 4.0 for most library MP3s | Cinematic and orchestral scores | The [publisher's usage page](https://www.scottbuckley.com.au/library/using-this-music/) also calls for synchronization with other media. Clarify raw redistribution before importing. |
+| [Musopen](https://musopen.org/music/) | Recording-specific rights | Classical recordings | Verify the composition, the recording, and any applicable [site terms](https://musopen.org/tos/). [Musopen rights FAQ](https://musopen.org/faq/) |
+| [Free Music Archive](https://freemusicarchive.org/) | Mixed, including licenses with commercial or derivative-use restrictions | Independent music across genres | Check the exact track license. [FMA license guide](https://freemusicarchive.org/License_Guide) |
+| [OpenGameArt CC0 Music](https://opengameart.org/content/cc0-music-0) | CC0 collection | Ambient, electronic, instrumentals, and loops | Verify the license and uploader's rights on each submission. |
+
+### Audio ingestion
+
+- Record the original source, composer and recording credits, license, and
+  any edits in the adjacent `<full-filename>.txt` file. Preserve any
+  notices and attribution required by CC BY.
+- Confirm rights for both the composition and the exact recording,
+  including any credited samples or other third-party material.
+- Exclude tracks identified as AI-generated. Prefer first-party,
+  creator-owned catalogs and use aggregators to find the original release.
+- Confirm raw audio redistribution explicitly when a source uses the
+  label “royalty-free.” Verify collection-wide licensing before any
+  automated bulk ingestion.
+
+### Production music taxonomy
+
+| Category | Production use |
+| --- | --- |
+| Underscore | Background music beneath narration |
+| Tension | Investigation, uncertainty, and suspense |
+| Pulse | Technology and data visualization |
+| Atmospheric | Establishing scenes and abstract visuals |
+| Contemplative | Reflective and emotional storytelling |
+| Dramatic | Conflict, revelations, and climaxes |
+| Playful | Explainers and lighthearted sequences |
+| Momentum | Montages and forward progression |
+| Stingers | Short musical punctuation |
+| Bumpers | Introductions, outros, and chapter transitions |
+
 ## Fonts
 
 See the [font corpus inventory](fonts/README.md) for font sources and their
