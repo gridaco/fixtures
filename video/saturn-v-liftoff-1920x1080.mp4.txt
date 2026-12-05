@@ -1,0 +1,15 @@
+Ultimate Saturn V Launch w Enhanced Sound (liftoff excerpt)
+
+Archival Saturn V footage showing engine ignition, liftoff, and retracting launch tower arms from several camera angles.
+
+Source page — https://images.nasa.gov/details/Ultimate%20Saturn%20V%20Launch%20w%20Enhanced%20Sound
+Download — https://images-assets.nasa.gov/video/Ultimate%20Saturn%20V%20Launch%20w%20Enhanced%20Sound/Ultimate%20Saturn%20V%20Launch%20w%20Enhanced%20Sound~large.mp4
+Credit — NASA / James Bilbrey, Marshall Space Flight Center.
+Source metadata — https://images-assets.nasa.gov/video/Ultimate%20Saturn%20V%20Launch%20w%20Enhanced%20Sound/metadata.json
+Rights — NASA archival picture. NASA-produced media is generally outside U.S. copyright protection. https://www.nasa.gov/nasa-brand-center/images-and-media/
+Changes — Extracted 00:30.000–01:00.000 from the 1080p download, omitted the enhanced audio, and encoded the picture as H.264 (libx264, CRF 18, medium preset, yuv420p) in a fast-start MP4.
+
+Video — 1920x1080, H.264 High, yuv420p, BT.709, 30/1 fps, 900 frames, 30.00 seconds.
+Audio streams — none.
+Source SHA-256 — 27173f1c9c43492758ecee90df6c78d9fc1866a67ac1e322d6f88bc062f873e2
+SHA-256 — 506c0bef50179d4b63b0b911c1b831f26ca99f938c63765a6cb12de4b7bedc2f

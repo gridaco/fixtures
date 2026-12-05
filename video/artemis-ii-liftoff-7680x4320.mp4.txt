@@ -1,0 +1,14 @@
+Artemis II Live Launch Coverage - Cessna (8K, 60fps)
+
+Aerial footage of the Artemis II launch from Kennedy Space Center on April 1, 2026. The excerpt covers ignition and the rocket clearing the tower. The native dimensions and frame rate exercise 8K video decoding and frame handling.
+
+Source page — https://images.nasa.gov/details/KSC-20260401-MH-JBP01-0001-Artemis_II_Launch_Cessna_GSS_8k_60fps-M19183
+Download — https://images-assets.nasa.gov/video/KSC-20260401-MH-JBP01-0001-Artemis_II_Launch_Cessna_GSS_8k_60fps-M19183/KSC-20260401-MH-JBP01-0001-Artemis_II_Launch_Cessna_GSS_8k_60fps-M19183~orig.mp4
+Credit — NASA / Jamie Peer, Kennedy Space Center.
+Source metadata — https://images-assets.nasa.gov/video/KSC-20260401-MH-JBP01-0001-Artemis_II_Launch_Cessna_GSS_8k_60fps-M19183/metadata.json
+Rights — U.S. public domain for NASA-produced footage. https://www.nasa.gov/nasa-brand-center/images-and-media/
+Changes — Extracted source time 00:11.000–00:25.000 and encoded it as a fast-start MP4 with the source dimensions and frame rate. Video uses libx264 Main at level 6.1 with the veryfast preset, CRF 18, a 26 Mb/s maximum rate, and a 13 Mb buffer. The silent source audio track was retained and encoded as AAC at 160 kb/s.
+
+Video — 7680x4320, H.264 Main level 6.1, yuv420p, BT.709, 60/1 fps, 840 frames, 14.00 seconds.
+Audio — AAC-LC, stereo, 48000 Hz, silent.
+SHA-256 — e80724b912ab288042b43165636ab4d0942cc71bc51c45142dfd8cff3910b4f7
